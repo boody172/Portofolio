@@ -1,209 +1,103 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Abdelrahman Samy | Architect & Visual Content Creator</title>
-  <meta name="description" content="عبدالرحمن سامي، معماري في الدمام وصانع محتوى بصري. أعمال العمارة والتصميم الداخلي، وفيديوهات وتصاميم تسويقية. Abdelrahman Samy, architect and visual content creator based in Dammam." />
-  <meta name="author" content="Abdelrahman Samy" />
-  <meta name="theme-color" content="#121110" />
-  <link rel="canonical" href="https://abdelrahman-samy-portofolio.vercel.app/" />
-  <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://abdelrahman-samy-portofolio.vercel.app/" />
-  <meta property="og:title" content="Abdelrahman Samy | Architect & Visual Content Creator" />
-  <meta property="og:description" content="Architecture, interiors, product videos and ad design. Based in Dammam, Saudi Arabia." />
-  <meta property="og:image" content="https://abdelrahman-samy-portofolio.vercel.app/assets/media/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="assets/media/profile.jpg" />
-  <link rel="preload" href="assets/fonts/noto-naskh-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/amiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/fonts.css" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>عبدالرحمن سامي | معماري وصانع محتوى بصري</title>
+  <meta name="description" content="أعمال عبدالرحمن سامي: عمارة وتصميم داخلي وأفلام 3D وإعلانات. Architecture, interiors, 3D films and ads by Abdelrahman Samy.">
+  <meta name="theme-color" content="#e8ecea">
+  <link rel="canonical" href="https://abdelrahman-samy-portofolio.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abdelrahman-samy-portofolio.vercel.app/">
+  <meta property="og:title" content="Abdelrahman Samy | Architect & Visual Content Creator">
+  <meta property="og:description" content="Architecture, interiors, 3D films and ads.">
+  <meta property="og:image" content="https://abdelrahman-samy-portofolio.vercel.app/assets/media/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
-<body data-world="home">
-  <!-- Loader -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <span class="loader__mark">AS</span>
-  </div>
-
-  <!-- Custom cursor (desktop only) -->
-  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
-
-  <!-- Navigation -->
-  <header class="nav" id="nav">
-    <a href="#/" class="nav__logo" data-link>
-      <span class="nav__mark" aria-hidden="true">AS</span>
-      <span class="nav__name" data-profile="name"></span>
-    </a>
-    <nav class="nav__links" id="navLinks">
-      <a href="#/" data-link data-route="home" data-i18n="nav.home"></a>
-      <a href="#/marketing" data-link data-route="marketing" data-i18n="nav.marketing"></a>
-      <a href="#/architecture" data-link data-route="architecture" data-i18n="nav.architecture"></a>
-      <a href="#about" data-scroll="about" data-i18n="nav.about"></a>
-      <a href="#contact" data-scroll="contact" data-i18n="nav.contact"></a>
+<body>
+  <a class="skip" href="#work" data-t="skip"></a>
+  <header class="top">
+    <a class="top__name" href="#/" data-p="name"></a>
+    <nav class="top__nav">
+      <a href="#work" data-t="work"></a>
+      <a href="#about" data-t="about"></a>
+      <a href="#contact" data-t="contact"></a>
+      <button type="button" id="lang"></button>
     </nav>
-    <div class="nav__actions">
-      <button class="lang" id="langToggle" type="button" aria-label="Change language">EN</button>
-      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
-    </div>
   </header>
 
-  <!-- ================= HOME ================= -->
-  <main id="viewHome" class="view">
-    <section class="split" id="split">
-      <div class="split__head">
-        <a href="#about" data-scroll="about" class="hero-id" data-cursor="enter">
-          <img class="hero-id__photo" data-profile-photo alt="" width="56" height="56" />
-          <span class="hero-id__text"><strong data-profile="name"></strong><span data-profile="role"></span></span>
-        </a>
-        <h1 class="split__title" data-profile="headline"></h1>
-        <div class="hero-ctas" id="heroCtas"></div>
-        <p class="split__hint" data-i18n="home.choose"></p>
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <h1 data-p="headline"></h1>
+        <p data-p="intro"></p>
       </div>
-      <a href="#/marketing" data-link class="panel panel--marketing" data-cursor="enter">
-        <div class="panel__media" data-world-cover="marketing"></div>
-        <div class="panel__shade"></div>
-        <div class="panel__content">
-          <span class="panel__index">01</span>
-          <h2 class="panel__title" data-world-title="marketing"></h2>
-          <p class="panel__intro" data-world-intro="marketing"></p>
-          <span class="panel__meta" data-world-meta="marketing"></span>
-          <span class="panel__cta"><span data-i18n="home.explore"></span> <i class="arrow"></i></span>
-        </div>
-      </a>
-      <a href="#/architecture" data-link class="panel panel--architecture" data-cursor="enter">
-        <div class="panel__media" data-world-cover="architecture"></div>
-        <div class="panel__shade"></div>
-        <div class="panel__content">
-          <span class="panel__index">02</span>
-          <h2 class="panel__title" data-world-title="architecture"></h2>
-          <p class="panel__intro" data-world-intro="architecture"></p>
-          <span class="panel__meta" data-world-meta="architecture"></span>
-          <span class="panel__cta"><span data-i18n="home.explore"></span> <i class="arrow"></i></span>
-        </div>
-      </a>
+      <div class="stage" id="stage">
+        <img id="stageImg" alt="">
+        <canvas id="stageCanvas" aria-hidden="true"></canvas>
+        <div class="cut" id="cut" aria-hidden="true"><i></i></div>
+        <input type="range" id="cutRange" min="0" max="100" value="0">
+      </div>
+      <div class="scenes">
+        <div class="scenes__tabs" id="scenes"></div>
+        <a class="scenes__open" id="sceneOpen" data-t="open"></a>
+      </div>
     </section>
 
-    <div class="hire" id="hire"></div>
-
-    <section class="section featured">
-      <div class="section__head reveal">
-        <p class="eyebrow" data-i18n="home.featuredEyebrow"></p>
-        <h2 class="section__title" data-i18n="home.featured"></h2>
-        <div class="featured__nav">
-          <button type="button" class="circle-btn" id="featPrev" aria-label="Previous"><i class="arrow arrow--back"></i></button>
-          <button type="button" class="circle-btn" id="featNext" aria-label="Next"><i class="arrow"></i></button>
-        </div>
+    <section class="work" id="work">
+      <div class="work__head">
+        <h2 data-t="work"></h2>
+        <div class="filters" id="filters"></div>
       </div>
-      <div class="carousel" id="featured"></div>
+      <div class="sheet" id="sheet"></div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="about__grid">
-        <div class="about__side reveal">
-          <figure class="portrait">
-            <img data-profile-photo alt="" loading="lazy" />
-            <figcaption><strong data-profile="name"></strong><span data-profile="location"></span></figcaption>
-          </figure>
-        </div>
-        <div class="reveal">
-          <p class="eyebrow" data-i18n="about.eyebrow"></p>
-          <h2 class="section__title" data-i18n="about.title"></h2>
-          <p class="about__text" data-profile="about"></p>
-          <div class="creds" id="creds"></div>
-          <div class="stats" id="stats"></div>
-          <div class="downloads" id="downloads"></div>
-        </div>
-      </div>
-      <div class="about__more">
-        <div class="reveal">
-          <h3 class="about__h" data-i18n="about.experience"></h3>
-          <ol class="timeline" id="timeline"></ol>
-        </div>
-        <div class="reveal">
-          <h3 class="about__h" data-i18n="about.tools"></h3>
-          <ul class="tools" id="tools"></ul>
-        </div>
-      </div>
-      <div class="services" id="services"></div>
+    <section class="about" id="about">
+      <p class="about__lead" data-p="about"></p>
+      <dl id="facts"></dl>
     </section>
   </main>
 
-  <!-- ================= WORLD (Marketing / Architecture) ================= -->
-  <main id="viewWorld" class="view" hidden>
-    <section class="world-hero">
-      <div class="world-hero__bg" id="worldBg"></div>
-      <div class="world-hero__content">
-        <a href="#/" data-link class="back"><i class="arrow arrow--back"></i> <span data-i18n="world.back"></span></a>
-        <p class="eyebrow" id="worldEyebrow"></p>
-        <h1 class="world-hero__title" id="worldTitle"></h1>
-        <p class="world-hero__intro" id="worldIntro"></p>
-        <div class="world-hero__row">
-          <button type="button" class="btn btn--accent" id="showreelBtn" data-cursor="play">
-            <span class="btn__play"></span><span data-i18n="world.showreel"></span>
-          </button>
-          <div class="world-hero__counts" id="worldCounts"></div>
-        </div>
-      </div>
-      <a href="#" class="world-switch" id="worldSwitch" data-link data-cursor="enter"></a>
-    </section>
-
-    <section class="section works">
-      <div class="toolbar" id="toolbar">
-        <div class="tabs" role="tablist" id="tabs">
-          <button role="tab" data-tab="all" data-i18n="tabs.all"></button>
-          <button role="tab" data-tab="video" data-i18n="tabs.video"></button>
-          <button role="tab" data-tab="image" data-i18n="tabs.image"></button>
-          <span class="tabs__ink" id="tabsInk"></span>
-        </div>
-        <div class="chips" id="chips"></div>
-      </div>
-      <div class="grid" id="grid"></div>
-      <p class="empty" id="empty" hidden data-i18n="world.empty"></p>
-    </section>
-  </main>
-
-  <!-- ================= CONTACT / FOOTER ================= -->
   <footer class="contact" id="contact">
-    <div class="contact__inner reveal">
-      <p class="eyebrow" data-i18n="contact.eyebrow"></p>
-      <h2 class="contact__title" data-i18n="contact.title"></h2>
-      <a class="contact__mail" id="contactMail" data-cursor="mail"></a>
-      <a class="contact__phone" id="contactPhone" dir="ltr"></a>
-      <div class="socials" id="socials"></div>
-    </div>
-    <div class="footer">
-      <span>© <span id="year"></span> <span data-profile="name"></span></span>
-      <span data-profile="location"></span>
-      <button type="button" class="to-top" id="toTop"><span data-i18n="contact.top"></span> ↑</button>
-    </div>
+    <h2 id="contactTitle"></h2>
+    <div class="contact__links" id="links"></div>
+    <p id="contactNote"></p>
   </footer>
 
-  <!-- ================= MODAL / LIGHTBOX ================= -->
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal__backdrop" data-close></div>
-    <div class="modal__dialog">
-      <button type="button" class="modal__close" data-close aria-label="Close">✕</button>
-      <div class="modal__stage" id="stage">
-        <div class="stage__media" id="stageMedia"></div>
-        <button type="button" class="stage__nav stage__nav--prev" id="stagePrev" aria-label="Previous"><i class="arrow arrow--back"></i></button>
-        <button type="button" class="stage__nav stage__nav--next" id="stageNext" aria-label="Next"><i class="arrow"></i></button>
-        <span class="stage__counter" id="stageCounter"></span>
+  <dialog class="viewer" id="viewer" aria-labelledby="vTitle">
+    <div class="viewer__bar">
+      <div class="viewer__pics" id="vPics">
+        <button type="button" id="vBack"></button>
+        <span id="vCount" dir="ltr"></span>
+        <button type="button" id="vFwd"></button>
       </div>
-      <div class="thumbs" id="thumbs"></div>
-      <aside class="modal__info" id="modalInfo"></aside>
+      <button type="button" id="vClose" data-t="close"></button>
     </div>
-  </div>
+    <div class="viewer__reel" id="vReel" tabindex="0" autofocus></div>
+    <div class="viewer__foot">
+      <div class="viewer__info">
+        <h2 id="vTitle"></h2>
+        <p id="vCaption"></p>
+        <p id="vDesc"></p>
+      </div>
+      <div class="viewer__nav">
+        <button type="button" id="vPrev" data-t="prev"></button>
+        <button type="button" id="vNext" data-t="next"></button>
+      </div>
+    </div>
+  </dialog>
 
-  <noscript><p style="padding:2rem;color:#fff">فعّل JavaScript عشان تشوف الأعمال.</p></noscript>
-
-  <!-- المحتوى: عدّل الملفات دي بس -->
-  <script src="assets/content/profile.js"></script>
-  <script src="assets/content/marketing.js"></script>
-  <script src="assets/content/architecture.js"></script>
-  <script src="assets/js/app.js"></script>
+  <noscript><p>الموقع محتاج JavaScript عشان يعرض الأعمال.</p></noscript>
+  <script src="/assets/content/profile.js"></script>
+  <script src="/assets/content/marketing.js"></script>
+  <script src="/assets/content/architecture.js"></script>
+  <script src="/assets/content/sizes.js"></script>
+  <script src="/assets/js/stage.js"></script>
+  <script src="/assets/js/app.js"></script>
 </body>
 </html>

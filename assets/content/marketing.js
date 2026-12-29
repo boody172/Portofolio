@@ -108,7 +108,6 @@ window.MARKETING = {
     {
       id: "egyptian-station-hall",
       category: "viz",
-      featured: true,
       size: "wide",
       title: { ar: "محطة مترو بطابع مصري قديم، فيديو 3D", en: "Ancient Egyptian themed metro station, 3D film" },
       description: {
